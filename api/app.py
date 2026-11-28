@@ -16,7 +16,7 @@ import jwt
 import psycopg
 from fastapi import FastAPI, Header, HTTPException, Request
 
-SECRET = os.environ.get("JWT_SECRET", "lab-only-secret")
+SECRET = os.environ.get("JWT_SECRET", "lab-only-signing-secret-at-least-32-bytes-long")
 AUDIENCE = "trialpulse-api"
 DB = os.environ.get("DATABASE_URL", "postgresql://postgres:lab@localhost:5432/postgres")
 

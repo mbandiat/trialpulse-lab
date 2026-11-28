@@ -14,7 +14,7 @@ import time
 
 import jwt
 
-SECRET = os.environ.get("JWT_SECRET", "lab-only-secret")
+SECRET = os.environ.get("JWT_SECRET", "lab-only-signing-secret-at-least-32-bytes-long")
 
 ttl = int(sys.argv[1]) if len(sys.argv) > 1 else 3600
 scope = sys.argv[2] if len(sys.argv) > 2 else "enrollment:read"
